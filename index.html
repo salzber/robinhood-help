@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robinhood Support • 24/7 Help</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://picsum.photos/id/1015/1920/1080');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <!-- Top Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="https://palegoldenrod-stingray-131453.hostingersite.com/wp-content/uploads/2026/02/Screenshot_642.png" 
+             alt="Robinhood" class="h-8">
+        <span class="text-xl font-semibold text-gray-800">Support</span>
+      </div>
+      <div class="flex items-center gap-8 text-gray-700">
+        <a href="#" class="hover:text-blue-600">Help Center</a>
+        <a href="#" class="hover:text-blue-600">Contact Us</a>
+        <a href="#" class="hover:text-blue-600">FAQs</a>
+        <button onclick="window.location.href='tel:+18883740375'" 
+                class="bg-green-600 hover:bg-green-700 text-white px-5 py-2.5 rounded-xl font-medium flex items-center gap-2">
+          <i class="fas fa-phone"></i> Call +1 (888) 374-0375
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg text-white py-24">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">We're Here to Help</h1>
+      <p class="text-xl md:text-2xl mb-10 text-gray-200">
+        24/7 support for your Robinhood account, trading, payments, and crypto questions.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button onclick="window.location.href='tel:+18883740375'" 
+                class="bg-white text-gray-900 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-100 flex items-center justify-center gap-3">
+          <i class="fas fa-phone text-2xl"></i>
+          Call Now: +1 (888) 374-0375
+        </button>
+        <button onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' })" 
+                class="border-2 border-white px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-white/10">
+          Send a Message
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Options -->
+  <section class="py-12 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
+        <i class="fas fa-headset text-5xl text-blue-600 mb-4"></i>
+        <h3 class="text-2xl font-semibold mb-2">Live Chat</h3>
+        <p class="text-gray-600">Instant help from our support team</p>
+        <button class="mt-6 text-blue-600 font-medium">Start Chat →</button>
+      </div>
+      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
+        <i class="fas fa-phone text-5xl text-green-600 mb-4"></i>
+        <h3 class="text-2xl font-semibold mb-2">Phone Support</h3>
+        <p class="text-gray-600">Talk to a specialist now</p>
+        <a href="tel:+18883740375" class="mt-6 inline-block text-green-600 font-medium">+1 (888) 374-0375</a>
+      </div>
+      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
+        <i class="fas fa-envelope text-5xl text-purple-600 mb-4"></i>
+        <h3 class="text-2xl font-semibold mb-2">Email</h3>
+        <p class="text-gray-600">We'll reply within hours</p>
+        <button class="mt-6 text-purple-600 font-medium">support@yourdomain.com</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Common Issues -->
+  <section class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">How Can We Help You Today?</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Account Verification & KYC</div>
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Payment & Deposit Issues</div>
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Crypto Trading Questions</div>
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Transaction Not Showing</div>
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Forgot Password / 2FA</div>
+        <div class="bg-white p-6 rounded-3xl shadow-sm">Withdrawal Delays</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact-form" class="py-20 bg-white">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-4">Send Us a Message</h2>
+      <p class="text-center text-gray-600 mb-10">Our team typically replies within 10 minutes during business hours.</p>
+      
+      <form class="space-y-6">
+        <div class="grid md:grid-cols-2 gap-6">
+          <input type="text" placeholder="Your Name" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
+          <input type="email" placeholder="Email Address" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
+        </div>
+        <input type="tel" placeholder="Phone Number" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
+        <textarea placeholder="Describe your issue..." rows="6" class="w-full px-6 py-4 border rounded-3xl focus:outline-none focus:border-blue-500"></textarea>
+        <button type="submit" 
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white py-5 rounded-3xl text-lg font-semibold">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p>© 2026 Robinhood Support • This is a demonstration page</p>
+      <p class="mt-2">For legitimate support, always use official app or website channels.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple form submission alert (replace with real backend later)
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Thank you! Our support team will get back to you shortly.");
+    });
+  </script>
+</body>
+</html>
