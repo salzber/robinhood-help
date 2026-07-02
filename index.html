@@ -1,136 +1,233 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Robinhood Support • 24/7 Help</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <style>
-    .hero-bg {
-      background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://picsum.photos/id/1015/1920/1080');
-      background-size: cover;
-      background-position: center;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 Support | Help Center</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#00c805', // Fintech signature green
+                        brandDark: '#1a1a1a',
+                        brandLight: '#f5f8fa'
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-gray-50 font-sans">
+<body class="bg-brandLight text-gray-800 font-sans antialiased">
 
-  <!-- Top Navigation -->
-  <nav class="bg-white shadow-md sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <img src="https://palegoldenrod-stingray-131453.hostingersite.com/wp-content/uploads/2026/02/Screenshot_642.png" 
-             alt="Robinhood" class="h-8">
-        <span class="text-xl font-semibold text-gray-800">Support</span>
-      </div>
-      <div class="flex items-center gap-8 text-gray-700">
-        <a href="#" class="hover:text-blue-600">Help Center</a>
-        <a href="#" class="hover:text-blue-600">Contact Us</a>
-        <a href="#" class="hover:text-blue-600">FAQs</a>
-        <button onclick="window.location.href='tel:+18883740375'" 
-                class="bg-green-600 hover:bg-green-700 text-white px-5 py-2.5 rounded-xl font-medium flex items-center gap-2">
-          <i class="fas fa-phone"></i> Call +1 (888) 374-0375
-        </button>
-      </div>
+    <div class="bg-brandDark text-white text-sm py-2 px-4 text-center flex justify-center items-center gap-4">
+        <span>Talk to Support 24/7:</span>
+        <a href="tel:+18663817925" class="font-bold text-brandGreen hover:underline">+1 (866) 381-7925</a>
     </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section class="hero-bg text-white py-24">
-    <div class="max-w-4xl mx-auto text-center px-6">
-      <h1 class="text-5xl md:text-6xl font-bold mb-6">We're Here to Help</h1>
-      <p class="text-xl md:text-2xl mb-10 text-gray-200">
-        24/7 support for your Robinhood account, trading, payments, and crypto questions.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <button onclick="window.location.href='tel:+18883740375'" 
-                class="bg-white text-gray-900 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-100 flex items-center justify-center gap-3">
-          <i class="fas fa-phone text-2xl"></i>
-          Call Now: +1 (888) 374-0375
-        </button>
-        <button onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' })" 
-                class="border-2 border-white px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-white/10">
-          Send a Message
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Quick Options -->
-  <section class="py-12 bg-white">
-    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6">
-      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
-        <i class="fas fa-headset text-5xl text-blue-600 mb-4"></i>
-        <h3 class="text-2xl font-semibold mb-2">Live Chat</h3>
-        <p class="text-gray-600">Instant help from our support team</p>
-        <button class="mt-6 text-blue-600 font-medium">Start Chat →</button>
-      </div>
-      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
-        <i class="fas fa-phone text-5xl text-green-600 mb-4"></i>
-        <h3 class="text-2xl font-semibold mb-2">Phone Support</h3>
-        <p class="text-gray-600">Talk to a specialist now</p>
-        <a href="tel:+18883740375" class="mt-6 inline-block text-green-600 font-medium">+1 (888) 374-0375</a>
-      </div>
-      <div class="text-center p-8 border rounded-3xl hover:shadow-xl transition">
-        <i class="fas fa-envelope text-5xl text-purple-600 mb-4"></i>
-        <h3 class="text-2xl font-semibold mb-2">Email</h3>
-        <p class="text-gray-600">We'll reply within hours</p>
-        <button class="mt-6 text-purple-600 font-medium">support@yourdomain.com</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Common Issues -->
-  <section class="py-16 bg-gray-100">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12">How Can We Help You Today?</h2>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Account Verification & KYC</div>
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Payment & Deposit Issues</div>
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Crypto Trading Questions</div>
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Transaction Not Showing</div>
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Forgot Password / 2FA</div>
-        <div class="bg-white p-6 rounded-3xl shadow-sm">Withdrawal Delays</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Form -->
-  <section id="contact-form" class="py-20 bg-white">
-    <div class="max-w-2xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-4">Send Us a Message</h2>
-      <p class="text-center text-gray-600 mb-10">Our team typically replies within 10 minutes during business hours.</p>
-      
-      <form class="space-y-6">
-        <div class="grid md:grid-cols-2 gap-6">
-          <input type="text" placeholder="Your Name" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
-          <input type="email" placeholder="Email Address" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
+    
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-leaf text-brandGreen text-2xl"></i>
+                <span class="text-2xl font-bold text-brandDark tracking-tight">
+                    <img src="https://palegoldenrod-stingray-131453.hostingersite.com/wp-content/uploads/2026/02/Screenshot_642.png" alt="">
+                </span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-4">
+                <a href="tel:+18663817925" class="bg-brandGreen text-brandDark px-6 py-2.5 rounded-full font-bold hover:bg-green-500 transition-colors shadow-sm">
+                    CALL +1 (866) 381-7925
+                </a>
+            </div>
         </div>
-        <input type="tel" placeholder="Phone Number" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-blue-500">
-        <textarea placeholder="Describe your issue..." rows="6" class="w-full px-6 py-4 border rounded-3xl focus:outline-none focus:border-blue-500"></textarea>
-        <button type="submit" 
-                class="w-full bg-blue-600 hover:bg-blue-700 text-white py-5 rounded-3xl text-lg font-semibold">
-          Send Message
-        </button>
-      </form>
-    </div>
-  </section>
+    </nav>
 
-  <!-- Footer -->
-  <footer class="bg-gray-900 text-gray-400 py-12">
-    <div class="max-w-6xl mx-auto px-6 text-center">
-      <p>© 2026 Robinhood Support • This is a demonstration page</p>
-      <p class="mt-2">For legitimate support, always use official app or website channels.</p>
-    </div>
-  </footer>
+    <section class="bg-white border-b border-gray-200 py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-6 text-brandDark">
+                24/7 Help for <span class="text-brandGreen">Robinhood</span> Users
+            </h1>
+            <p class="text-lg sm:text-xl mb-8 text-gray-600 max-w-2xl mx-auto">
+                Buying, selling, or transferring via our platform? Get quick answers and live help. We help customers troubleshoot payments, track orders, and secure accounts. Chat, email, or call for step-by-step guidance.
+            </p>
+            <div class="flex justify-center">
+                <a href="tel:+18663817925" class="bg-brandDark text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-gray-800 transition-colors shadow-lg flex items-center gap-3">
+                    <i class="fas fa-phone-alt text-brandGreen"></i>
+                    Robinhood Support: +1 (866) 381-7925
+                </a>
+            </div>
+        </div>
+    </section>
 
-  <script>
-    // Simple form submission alert (replace with real backend later)
-    document.querySelector('form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      alert("Thank you! Our support team will get back to you shortly.");
-    });
-  </script>
+    <section class="py-16 bg-brandLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brandDark">Stuck with an issue? Reach out.</h2>
+                <p class="text-gray-600 mt-3">Our specialists will walk you through a fix step by step.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-credit-card text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Payment Troubleshooting</h3>
+                        <p class="text-gray-600 text-sm">Resolve card declines, account holds, and double charges.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-search-dollar text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Order Status</h3>
+                        <p class="text-gray-600 text-sm">Transaction lookups and real-time tracking.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-id-card text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">KYC & Verification</h3>
+                        <p class="text-gray-600 text-sm">Guidance through the ID review and verification process.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-undo-alt text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Refunds & Disputes</h3>
+                        <p class="text-gray-600 text-sm">Detailed information on getting your money back.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-chart-pie text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Limits & Fees</h3>
+                        <p class="text-gray-600 text-sm">Processing times, account limits, and fee structures explained.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-start gap-4">
+                    <i class="fas fa-shield-alt text-2xl text-brandGreen mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1">Account Security</h3>
+                        <p class="text-gray-600 text-sm">Recovery tips and securing your account from unauthorized access.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">How to Buy Crypto on Robinhood</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-brandDark mb-4">Your balance is always redeemable</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Top up with ease and access your balance anytime. Convert your funds instantly to EUR, GBP, or USD whenever you need.</p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Your balance stays flexible—redeem or convert it into EUR, GBP, or USD at your convenience.</p>
+                    <p class="text-gray-600 font-semibold text-brandGreen">No lock-ins. Withdraw or exchange your balance to major currencies anytime.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 text-center">
+                    <i class="fab fa-bitcoin text-6xl text-brandDark mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Buy crypto with Visa, Mastercard</h4>
+                    <p class="text-gray-500 text-sm">Support for BTC, ETH, USDT, BNB, TRX, BCH, OKB and more—right from your wallet.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center flex-row-reverse">
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 text-center md:order-1">
+                    <i class="fas fa-globe-americas text-6xl text-brandDark mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">150+ Countries</h4>
+                    <p class="text-gray-500 text-sm">Use your bank card or local rails to purchase leading assets. Simple, secure, and quick.</p>
+                </div>
+                <div class="md:order-2">
+                    <h3 class="text-2xl font-bold text-brandDark mb-4">Worldwide coverage</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Purchase crypto across 150+ countries using your local currency. Flexible payment methods tailored for you.</p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">From Europe to Asia, access crypto worldwide with local currency payments.</p>
+                    <p class="text-gray-600 font-semibold text-brandGreen">Global reach, local convenience—buy and sell crypto in your currency, anywhere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brandDark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Contact Us – We're Here 24/7</h2>
+                <p class="text-gray-400 max-w-3xl mx-auto">At Robinhood, we know that crypto transactions never sleep. That’s why our customer support team is available 24/7 worldwide to help you with account setup, payments, verifications, refunds, and technical issues.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h4 class="font-bold text-brandGreen mb-2 text-lg">New Account Assistance</h4>
+                    <p class="text-gray-400 text-sm mb-3">Our specialists guide you through account creation, KYC verification, and your first transactions.</p>
+                   <a href="tel:+18663817925" class="text-white hover:text-brandGreen text-sm font-bold">Call Anytime: +1 (866) 381-7925</a>
+                </div>
+                <div>
+                    <h4 class="font-bold text-brandGreen mb-2 text-lg">Online Services</h4>
+                    <p class="text-gray-400 text-sm mb-3">Having trouble logging in, sending/receiving crypto, or using our payment gateway? Get instant help.</p>
+                    <a href="tel:+18663817925" class="text-white hover:text-brandGreen text-sm font-bold">Available 24/7: +1 (866) 381-7925 </a>
+                </div>
+                <div>
+                    <h4 class="font-bold text-brandGreen mb-2 text-lg">Help With Existing Accounts</h4>
+                    <p class="text-gray-400 text-sm mb-3">Need support for a pending transaction, refund request, or balance issue? Our experts provide assistance.</p>
+                    <a href="tel:+18663817925" class="text-white hover:text-brandGreen text-sm font-bold">Customer Care: +1 (866) 381-7925</a>
+                </div>
+                <div>
+                    <h4 class="font-bold text-brandGreen mb-2 text-lg">International Support</h4>
+                    <p class="text-gray-400 text-sm mb-3">We’re here for you in 150+ countries with multilingual advisors and region-specific solutions.</p>
+                    <a href="tel:+18663817925" class="text-white hover:text-brandGreen text-sm font-bold">Global Helpline: +1 (866) 381-7925</a>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="tel:+18663817925" class="inline-block bg-brandGreen text-brandDark px-8 py-3 rounded-full font-bold hover:bg-green-500 transition-colors shadow-lg">
+                    24 / 7 Call Support
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-200 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-12">
+            
+            <div>
+                <h4 class="font-bold text-xl mb-4 text-brandDark">Headquarters & Mailing Address</h4>
+                <address class="not-italic text-gray-600 leading-relaxed">
+                    Robinhood Support Division<br>
+                    One North Jefferson Ave.<br>
+                    St. Louis, MO 63103
+                </address>
+                <div class="mt-6">
+                    <p class="font-bold text-brandDark mb-2">Get Instant Help – Anytime, Anywhere</p>
+                    <p class="text-gray-600 text-sm mb-4">Our smart virtual assistant is available 24/7 through our Customer Support app or website. Whether it’s midnight or Monday morning, help is just a message away.</p>
+                    <a href="tel:+18663817925" class="text-brandGreen font-bold hover:underline">Contact us: +1 (866) 381-7925</a>
+                </div>
+            </div>
+
+            <div class="bg-red-50 p-6 rounded-2xl border border-red-100">
+                <h4 class="font-bold text-red-600 text-xl mb-4 flex items-center gap-2">
+                    <i class="fas fa-exclamation-triangle"></i> Important Security Reminder
+                </h4>
+                <p class="text-gray-700 mb-4 font-medium">To protect your funds and personal data:</p>
+                <ul class="list-disc pl-5 text-gray-600 space-y-2 text-sm mb-6">
+                    <li>Never share wallet seed phrases, private keys, or full card details.</li>
+                    <li>Do not include usernames, passwords, or government IDs in email/chat.</li>
+                    <li>We cannot accept buy/sell orders, fund transfers, or account changes by email.</li>
+                </ul>
+                <p class="text-gray-700 text-sm font-semibold">
+                    Always use the official portal or helpline for sensitive requests.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
 </body>
 </html>
